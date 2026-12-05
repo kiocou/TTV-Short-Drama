@@ -10,7 +10,7 @@
 
 <p>
   <a href="https://github.com/kiocou/TTV-Short-Drama/releases">
-    <img src="https://img.shields.io/badge/下载安装包-v0.0.4-2563eb?style=for-the-badge" alt="下载安装包 v0.0.4" />
+    <img src="https://img.shields.io/badge/下载安装包-v0.0.5-2563eb?style=for-the-badge" alt="下载安装包 v0.0.5" />
   </a>
   <img src="https://img.shields.io/badge/Windows-x64%20%7C%20ARM64-0f172a?style=for-the-badge" alt="Windows x64 / ARM64" />
   <img src="https://img.shields.io/badge/macOS-Apple%20Silicon%20%7C%20Intel-0f172a?style=for-the-badge" alt="macOS Apple Silicon / Intel" />
@@ -35,7 +35,7 @@
 - 💾 **红果账号同步与断点续播**：支持手机验证码登录红果账号，多端同步历史 / 收藏 / 喜欢与「接着看」断点续播，受限触发时自动匿名兜底拉流。
 - 🎨 **三套材质 + 双主题配色**：支持实时预览切换 **云母（Mica）/ 液态玻璃（Liquid Glass）/ 拟物（Neumorphism）** 三套材质，搭配校准后的浅色与暗色黑红双主题。
 - 🤖 **智能体联动（可选）**：支持接入本地 AI 编程工具（Claude Code / Codex / Gemini / Cursor 等）事件状态悬浮卡。
-- 🔄 **应用内自动更新**：自动匹配当前操作系统与 CPU 架构，支持多线路并发测速选路、分片并发下载与 SHA-256 校验，设置页缓存占用与自动清理同口径精准收敛。
+- 🔄 **应用内自动更新**：自动匹配当前操作系统与 CPU 架构，支持弹窗打开即预检、多镜像无代理并发抢占下载、SHA-256 校验与结构化 Markdown 更新日志即时呈现；设置页缓存占用与自动清理同口径精准收敛。
 
 ## 📸 界面预览
 

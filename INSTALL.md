@@ -1,6 +1,6 @@
 # 安装与使用说明 — TTV Short Drama
 
-本指南面向桌面端最终用户与本地调试维护者，说明 **TTV Short Drama（v0.0.4）** 在 Windows 与 macOS 下的下载选包、安装放行、硬件增强要求、应用内更新、数据隔离及常见问题处理。
+本指南面向桌面端最终用户与本地调试维护者，说明 **TTV Short Drama（v0.0.5）** 在 Windows 与 macOS 下的下载选包、安装放行、硬件增强要求、应用内更新、数据隔离及常见问题处理。
 
 ---
 
@@ -88,6 +88,6 @@ xattr -cr "/Applications/TTV Short Drama.app"
 |---|---|
 | 启动后列表一直加载 / 封面空白 | 进入 **系统设置 → 网络设置**，核对连接模式（自动 / 直连 / 本地代理），或关闭失效的系统代理后重试 |
 | 应用内更新下载慢或超时 | 更新器支持并发多线路测速与自动镜像选择；若网络环境切换过代理，点击**重新测速/重试下载**即可 |
-| 独立 MPV 播放器无法切集或小窗无画面 | 升级到 **v0.0.4** 或更高版本；检查安装目录 `resources/ttv-player/` 下 `ttv-player.exe` 与 `libmpv-2.dll` 是否完整 |
+| 独立 MPV 播放器无法切集或小窗无画面 | 升级到 **v0.0.5** 或更高版本；检查安装目录 `resources/ttv-player/` 下 `ttv-player.exe` 与 `libmpv-2.dll` 是否完整 |
 | 从旧版本升级后材质或配色显示异常 | 进入 **系统设置 → 外观** 重新切换一次主题模式（浅色 / 暗色）或界面材质（云母 / 液态玻璃 / 拟物）即可刷新缓存 |
 | 构建源码时报缺失运行库或图标失败 | 先运行 `powershell -NoProfile -ExecutionPolicy Bypass -File scripts/ensure-integrity.ps1` 检查 LFS 资源与 `ttv-player.exe` 暂存状态 |
