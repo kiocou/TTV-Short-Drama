@@ -10,7 +10,7 @@
 
 <p>
   <a href="https://github.com/kiocou/TTV-Short-Drama/releases">
-    <img src="https://img.shields.io/badge/下载安装包-v0.0.7-2563eb?style=for-the-badge" alt="下载安装包 v0.0.7" />
+    <img src="https://img.shields.io/badge/下载安装包-v0.0.8-2563eb?style=for-the-badge" alt="下载安装包 v0.0.8" />
   </a>
   <img src="https://img.shields.io/badge/Windows-x64%20%7C%20ARM64-0f172a?style=for-the-badge" alt="Windows x64 / ARM64" />
   <img src="https://img.shields.io/badge/macOS-Apple%20Silicon%20%7C%20Intel-0f172a?style=for-the-badge" alt="macOS Apple Silicon / Intel" />
